@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: grey;
+    margin: 0;
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    margin-top: 15rem;
+}
+.calculatorContainer{
+    margin: auto;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.container {
+    display: flex;
+    gap: 20px; /* space between numbers and operations */
+}
+.numbers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    gap: 10px; /* space between buttons */
+}
+.operations {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* space between buttons */
+}
+button{
+    width: 4rem;
+    height: 4rem;
+    border-radius: 5px;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+button:hover{
+    background-color: lightgrey;
+}
+.operations button{
+    background-color: lightblue;
+}
+.operations button:hover{
+    background-color: deepskyblue;
+}
+input{
+    width: 84%;
+    height: 4rem;
+    font-size: 1.5rem;
+    text-align: right;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 0 10px;
+}
